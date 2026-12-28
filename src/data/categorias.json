@@ -1,0 +1,11 @@
+[
+  { "id": "tecnologia", "nombre": "Tecnología", "color": "rojo", "ancho": 4 },
+  { "id": "ps5", "nombre": "PS5", "color": "azul", "ancho": 2 },
+  { "id": "camaras", "nombre": "Cámaras de seguridad", "color": "gris", "ancho": 3 },
+  { "id": "celulares", "nombre": "Celulares y auto", "color": "claro", "ancho": 3 },
+  { "id": "perfumes-arabes", "nombre": "Perfumes árabes", "color": "azul", "ancho": 4 },
+  { "id": "karseell", "nombre": "Karseell", "color": "rojo", "ancho": 2 },
+  { "id": "perfumes-importados", "nombre": "Perfumes importados", "color": "claro", "ancho": 2 },
+  { "id": "cuidado", "nombre": "Cuidado personal", "color": "rojo", "ancho": 2 },
+  { "id": "bazar", "nombre": "Bazar y hogar", "color": "gris", "ancho": 2 }
+]

@@ -1,0 +1,1023 @@
+[
+  {
+    "id": "auriculares-jbl-tune-720bt-negro",
+    "categoria": "tecnologia",
+    "marca": "JBL",
+    "nombre": "Auriculares JBL Tune 720BT negro",
+    "precio": 90000,
+    "precioAnterior": 120000,
+    "descripcion": "Auriculares inalámbricos por Bluetooth, de vincha, en color negro.",
+    "fotos": [
+      "auriculares-jbl-tune-720bt-negro-1.webp",
+      "auriculares-jbl-tune-720bt-negro-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "echo-dot-5-generacion-negro",
+    "categoria": "tecnologia",
+    "marca": "Amazon",
+    "nombre": "Echo Dot 5ª generación negro",
+    "precio": 140000,
+    "precioAnterior": 165000,
+    "descripcion": "Parlante inteligente con Alexa: música, alarmas y control de dispositivos compatibles con la voz.",
+    "fotos": [
+      "echo-dot-5-generacion-negro-1.webp",
+      "echo-dot-5-generacion-negro-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "fire-tv-stick-lite",
+    "categoria": "tecnologia",
+    "marca": "Amazon",
+    "nombre": "Fire TV Stick Lite",
+    "precio": 80000,
+    "precioAnterior": 106000,
+    "descripcion": "Convierte un televisor con entrada HDMI en smart TV. Incluye control por voz con Alexa.",
+    "fotos": [
+      "fire-tv-stick-lite-1.webp",
+      "fire-tv-stick-lite-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "proyector-hy320",
+    "categoria": "tecnologia",
+    "marca": "HY320",
+    "nombre": "Proyector HY320",
+    "precio": 135000,
+    "precioAnterior": null,
+    "descripcion": "Proyector compacto para ver películas, series y juegos en pantalla grande.",
+    "fotos": [
+      "proyector-hy320-1.webp",
+      "proyector-hy320-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "mini-proyector-hy300",
+    "categoria": "tecnologia",
+    "marca": "HY300",
+    "nombre": "Mini proyector HY300",
+    "precio": 85000,
+    "precioAnterior": null,
+    "descripcion": "Proyecta hasta 130 pulgadas. Color blanco.",
+    "fotos": [
+      "mini-proyector-hy300-1.webp",
+      "mini-proyector-hy300-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "echo-dot-5-generacion-blanco",
+    "categoria": "tecnologia",
+    "marca": "Amazon",
+    "nombre": "Echo Dot 5ª generación blanco",
+    "precio": 140000,
+    "precioAnterior": 165000,
+    "descripcion": "Parlante inteligente con Alexa: música, alarmas y control de dispositivos compatibles con la voz.",
+    "fotos": [
+      "echo-dot-5-generacion-blanco-1.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "echo-dot-5-generacion-azul",
+    "categoria": "tecnologia",
+    "marca": "Amazon",
+    "nombre": "Echo Dot 5ª generación azul",
+    "precio": 140000,
+    "precioAnterior": 165000,
+    "descripcion": "Parlante inteligente con Alexa: música, alarmas y control de dispositivos compatibles con la voz.",
+    "fotos": [
+      "echo-dot-5-generacion-azul-1.webp",
+      "echo-dot-5-generacion-azul-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "parlante-xtrmm4-led",
+    "categoria": "tecnologia",
+    "marca": "XTRMM4",
+    "nombre": "Parlante XTRMM4 LED",
+    "precio": 60000,
+    "precioAnterior": null,
+    "descripcion": "Parlante con luces LED.",
+    "fotos": [
+      "parlante-xtrmm4-led-1.webp",
+      "parlante-xtrmm4-led-2.png"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "smart-tv-box-4-32",
+    "categoria": "tecnologia",
+    "marca": "TV Box",
+    "nombre": "Smart TV Box 4/32",
+    "precio": 30000,
+    "precioAnterior": null,
+    "descripcion": "Convertidor a smart TV con Android 10.1, 4 GB de RAM y 32 GB de memoria.",
+    "fotos": [
+      "smart-tv-box-4-32-1.webp",
+      "smart-tv-box-4-32-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "contadora-de-billetes-hitoshy",
+    "categoria": "tecnologia",
+    "marca": "Hitoshy",
+    "nombre": "Contadora de billetes Hitoshy",
+    "precio": 97000,
+    "precioAnterior": null,
+    "descripcion": "Cuenta pesos y dólares y detecta billetes falsos. Viene con pantalla externa.",
+    "fotos": [
+      "contadora-de-billetes-hitoshy-1.webp",
+      "contadora-de-billetes-hitoshy-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "parlante-jbl-go-5-negro",
+    "categoria": "tecnologia",
+    "marca": "JBL",
+    "nombre": "Parlante JBL Go 5 negro",
+    "precio": 90000,
+    "precioAnterior": 120000,
+    "descripcion": "Parlante portátil con Bluetooth y 4,8 W de potencia.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "dji-osmo-pocket-4-creator-combo",
+    "categoria": "tecnologia",
+    "marca": "DJI",
+    "nombre": "DJI Osmo Pocket 4 Creator Combo",
+    "precio": 1800000,
+    "precioAnterior": 2200000,
+    "descripcion": "Cámara de bolsillo que graba en 4K hasta 240 cuadros por segundo, con los accesorios del Creator Combo.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "samsung-galaxy-z-flip6-512-gb-silver-shadow",
+    "categoria": "tecnologia",
+    "marca": "Samsung",
+    "nombre": "Samsung Galaxy Z Flip6 512 GB Silver Shadow",
+    "precio": 1430000,
+    "precioAnterior": null,
+    "descripcion": "Celular plegable con doble cámara trasera y 512 GB de memoria.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "dualsense-ps5-blanco",
+    "categoria": "ps5",
+    "marca": "Sony",
+    "nombre": "DualSense PS5 blanco",
+    "precio": 140000,
+    "precioAnterior": 175000,
+    "descripcion": "Joystick inalámbrico DualSense, con respuesta háptica, gatillos adaptativos y micrófono integrado.",
+    "fotos": [
+      "dualsense-ps5-blanco-1.jpg",
+      "dualsense-ps5-blanco-2.jpg"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "dualsense-ps5-cosmic-red",
+    "categoria": "ps5",
+    "marca": "Sony",
+    "nombre": "DualSense PS5 Cosmic Red",
+    "precio": 155000,
+    "precioAnterior": 180000,
+    "descripcion": "Joystick inalámbrico DualSense, con respuesta háptica, gatillos adaptativos y micrófono integrado.",
+    "fotos": [
+      "dualsense-ps5-cosmic-red-1.webp",
+      "dualsense-ps5-cosmic-red-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "dualsense-ps5-starlight-blue",
+    "categoria": "ps5",
+    "marca": "Sony",
+    "nombre": "DualSense PS5 Starlight Blue",
+    "precio": 145000,
+    "precioAnterior": 170000,
+    "descripcion": "Joystick inalámbrico DualSense, con respuesta háptica, gatillos adaptativos y micrófono integrado.",
+    "fotos": [
+      "dualsense-ps5-starlight-blue-1.webp",
+      "dualsense-ps5-starlight-blue-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "dualsense-ps5-hyperpop-remix-green",
+    "categoria": "ps5",
+    "marca": "Sony",
+    "nombre": "DualSense PS5 Hyperpop Remix Green",
+    "precio": 155000,
+    "precioAnterior": 170000,
+    "descripcion": "Joystick inalámbrico DualSense, con respuesta háptica, gatillos adaptativos y micrófono integrado.",
+    "fotos": [
+      "dualsense-ps5-hyperpop-remix-green-1.jpg",
+      "dualsense-ps5-hyperpop-remix-green-2.jpg"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "dualsense-ps5-negro-con-cable-usb-c",
+    "categoria": "ps5",
+    "marca": "Sony",
+    "nombre": "DualSense PS5 negro con cable USB-C",
+    "precio": 145000,
+    "precioAnterior": 170000,
+    "descripcion": "Joystick inalámbrico DualSense, con respuesta háptica, gatillos adaptativos y micrófono integrado. Sirve para PS5, PC y celular.",
+    "fotos": [
+      "dualsense-ps5-negro-con-cable-usb-c-1.webp",
+      "dualsense-ps5-negro-con-cable-usb-c-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "camara-wifi-exterior-con-panel-solar",
+    "categoria": "camaras",
+    "marca": "IPC",
+    "nombre": "Cámara WiFi exterior con panel solar",
+    "precio": 130000,
+    "precioAnterior": 170000,
+    "descripcion": "Cámara robótica para exterior, con conexión WiFi y carga por panel solar.",
+    "fotos": [
+      "camara-wifi-exterior-con-panel-solar-1.webp",
+      "camara-wifi-exterior-con-panel-solar-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "camara-de-seguridad-inteligente-seisa",
+    "categoria": "camaras",
+    "marca": "Seisa",
+    "nombre": "Cámara de seguridad inteligente Seisa",
+    "precio": 35000,
+    "precioAnterior": null,
+    "descripcion": "Cámara IP que gira 360° y detecta movimiento. Color blanco.",
+    "fotos": [
+      "camara-de-seguridad-inteligente-seisa-1.webp",
+      "camara-de-seguridad-inteligente-seisa-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "camara-de-seguridad-interior-ipc-i102",
+    "categoria": "camaras",
+    "marca": "IPC",
+    "nombre": "Cámara de seguridad interior IPC-I102",
+    "precio": 35000,
+    "precioAnterior": null,
+    "descripcion": "Cámara para interior con giro de casi 360°. Color blanco.",
+    "fotos": [
+      "camara-de-seguridad-interior-ipc-i102-1.webp",
+      "camara-de-seguridad-interior-ipc-i102-2.jpg"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "camara-domo-360",
+    "categoria": "camaras",
+    "marca": "Domo",
+    "nombre": "Cámara domo 360",
+    "precio": 35000,
+    "precioAnterior": null,
+    "descripcion": "Cámara tipo foco que gira 360°. Color blanco.",
+    "fotos": [
+      "camara-domo-360-1.jpg"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "soporte-de-celular-para-auto-seisa-2113-f",
+    "categoria": "celulares",
+    "marca": "Seisa",
+    "nombre": "Soporte de celular para auto Seisa 2113-F",
+    "precio": 9000,
+    "precioAnterior": null,
+    "descripcion": "Con ventosa, brazo extensible y giro de 360°. Sirve para celulares y GPS.",
+    "fotos": [
+      "soporte-de-celular-para-auto-seisa-2113-f-1.webp",
+      "soporte-de-celular-para-auto-seisa-2113-f-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "soporte-de-celular-para-espejo-seisa-hx-zj42",
+    "categoria": "celulares",
+    "marca": "Seisa",
+    "nombre": "Soporte de celular para espejo Seisa HX-ZJ42",
+    "precio": 7000,
+    "precioAnterior": null,
+    "descripcion": "Se sujeta al espejo retrovisor, gira 360° y tiene apoyos de silicona.",
+    "fotos": [
+      "soporte-de-celular-para-espejo-seisa-hx-zj42-1.webp",
+      "soporte-de-celular-para-espejo-seisa-hx-zj42-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "aspiradora-para-auto-recargable-3-en-1",
+    "categoria": "celulares",
+    "marca": "Auto",
+    "nombre": "Aspiradora para auto recargable 3 en 1",
+    "precio": 15000,
+    "precioAnterior": null,
+    "descripcion": "Inalámbrica y liviana. Aspira y también sopla para sacar el polvo.",
+    "fotos": [
+      "aspiradora-para-auto-recargable-3-en-1-1.webp",
+      "aspiradora-para-auto-recargable-3-en-1-2.jpg"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "cargador-tipo-c-seisa-apd-889",
+    "categoria": "celulares",
+    "marca": "Seisa",
+    "nombre": "Cargador tipo C Seisa APD-889",
+    "precio": 12000,
+    "precioAnterior": null,
+    "descripcion": "Cargador de pared con conector tipo C.",
+    "fotos": [
+      "cargador-tipo-c-seisa-apd-889-1.webp",
+      "cargador-tipo-c-seisa-apd-889-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "cargador-para-iphone-14-pro-max",
+    "categoria": "celulares",
+    "marca": "iPhone",
+    "nombre": "Cargador para iPhone 14 Pro Max",
+    "precio": 15000,
+    "precioAnterior": null,
+    "descripcion": "Adaptador USB-C de 20 W con cable.",
+    "fotos": [
+      "cargador-para-iphone-14-pro-max-1.webp",
+      "cargador-para-iphone-14-pro-max-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "cargador-tipo-c-para-iphone-15-y-16-pro-max",
+    "categoria": "celulares",
+    "marca": "iPhone",
+    "nombre": "Cargador tipo C para iPhone 15 y 16 Pro Max",
+    "precio": 15000,
+    "precioAnterior": null,
+    "descripcion": "Cargador con conector tipo C para iPhone 15 y 16.",
+    "fotos": [
+      "cargador-tipo-c-para-iphone-15-y-16-pro-max-1.webp",
+      "cargador-tipo-c-para-iphone-15-y-16-pro-max-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-asad-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Asad 100 ml",
+    "precio": 55000,
+    "precioAnterior": 65000,
+    "descripcion": "Eau de parfum para hombre.",
+    "fotos": [
+      "lattafa-asad-100-ml-1.webp",
+      "lattafa-asad-100-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-khamrah-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Khamrah 100 ml",
+    "precio": 50000,
+    "precioAnterior": 75000,
+    "descripcion": "Eau de parfum unisex con canela, vainilla y un toque picante.",
+    "fotos": [
+      "lattafa-khamrah-100-ml-1.webp",
+      "lattafa-khamrah-100-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-yara-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Yara 100 ml",
+    "precio": 53000,
+    "precioAnterior": 55000,
+    "descripcion": "Eau de parfum para mujer: tropical, dulce y cremoso.",
+    "fotos": [
+      "lattafa-yara-100-ml-1.webp",
+      "lattafa-yara-100-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "armaf-club-de-nuit-intense-105-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Armaf",
+    "nombre": "Armaf Club de Nuit Intense 105 ml",
+    "precio": 65000,
+    "precioAnterior": 70000,
+    "descripcion": "Eau de toilette para hombre.",
+    "fotos": [
+      "armaf-club-de-nuit-intense-105-ml-1.webp",
+      "armaf-club-de-nuit-intense-105-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-asad-bourbon-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Asad Bourbon 100 ml",
+    "precio": 59000,
+    "precioAnterior": 65000,
+    "descripcion": "Eau de parfum que abre con pimienta rosa, lavanda y ciruela.",
+    "fotos": [
+      "lattafa-asad-bourbon-100-ml-1.webp",
+      "lattafa-asad-bourbon-100-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-bade-e-al-oud-honor-glory-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Bade'e Al Oud Honor & Glory 100 ml",
+    "precio": 55000,
+    "precioAnterior": 65000,
+    "descripcion": "Eau de parfum con piña, crème brûlée, canela y pimienta negra.",
+    "fotos": [
+      "lattafa-bade-e-al-oud-honor-glory-100-ml-1.webp",
+      "lattafa-bade-e-al-oud-honor-glory-100-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-bade-e-al-oud-for-glory-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Bade'e Al Oud For Glory 100 ml",
+    "precio": 53000,
+    "precioAnterior": 55000,
+    "descripcion": "Eau de parfum amaderado, con azafrán, nuez moscada y lavanda en la salida.",
+    "fotos": [
+      "lattafa-bade-e-al-oud-for-glory-100-ml-1.webp",
+      "lattafa-bade-e-al-oud-for-glory-100-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-yara-candy-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Yara Candy 100 ml",
+    "precio": 45000,
+    "precioAnterior": 55000,
+    "descripcion": "Eau de parfum dulce, de la familia Yara.",
+    "fotos": [
+      "lattafa-yara-candy-100-ml-1.webp",
+      "lattafa-yara-candy-100-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "al-haramain-amber-oud-gold-edition-120-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Al Haramain",
+    "nombre": "Al Haramain Amber Oud Gold Edition 120 ml",
+    "precio": 100000,
+    "precioAnterior": 120000,
+    "descripcion": "Eau de parfum unisex.",
+    "fotos": [
+      "al-haramain-amber-oud-gold-edition-120-ml-1.webp",
+      "al-haramain-amber-oud-gold-edition-120-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "maison-alhambra-philos-pura-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Maison Alhambra",
+    "nombre": "Maison Alhambra Philos Pura 100 ml",
+    "precio": 50000,
+    "precioAnterior": 60000,
+    "descripcion": "Eau de parfum unisex, frutal, con naranja, bergamota y limón en la salida.",
+    "fotos": [
+      "maison-alhambra-philos-pura-100-ml-1.webp",
+      "maison-alhambra-philos-pura-100-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "maison-alhambra-delilah-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Maison Alhambra",
+    "nombre": "Maison Alhambra Delilah 100 ml",
+    "precio": 45000,
+    "precioAnterior": 50000,
+    "descripcion": "Eau de parfum intenso, ideal para el invierno y la noche.",
+    "fotos": [
+      "maison-alhambra-delilah-100-ml-1.webp",
+      "maison-alhambra-delilah-100-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "fragrance-world-jack-80-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Fragrance World",
+    "nombre": "Fragrance World Jack 80 ml",
+    "precio": 80000,
+    "precioAnterior": 95000,
+    "descripcion": "Amaderado especiado, con cardamomo, lavanda y cedro. Inspirado en La Nuit de L’Homme Bleu Électrique.",
+    "fotos": [
+      "fragrance-world-jack-80-ml-1.webp",
+      "fragrance-world-jack-80-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-khamrah-dukhan",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Khamrah Dukhan",
+    "precio": 55000,
+    "precioAnterior": 80000,
+    "descripcion": "Eau de parfum de la línea Khamrah.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "armaf-odyssey-mandarin-sky-limited",
+    "categoria": "perfumes-arabes",
+    "marca": "Armaf",
+    "nombre": "Armaf Odyssey Mandarin Sky Limited",
+    "precio": 55000,
+    "precioAnterior": 70000,
+    "descripcion": "Fragancia de la línea Odyssey.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-eclaire-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Eclaire 100 ml",
+    "precio": 70000,
+    "precioAnterior": 85000,
+    "descripcion": "Eau de parfum intenso.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-fakhar-woman-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Fakhar Woman 100 ml",
+    "precio": 55000,
+    "precioAnterior": 65000,
+    "descripcion": "Eau de parfum para mujer, ligero y afrutado.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-fakhar-pride-men-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Fakhar Pride Men 100 ml",
+    "precio": 55000,
+    "precioAnterior": 65000,
+    "descripcion": "Eau de parfum para hombre.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-her-confession-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Her Confession 100 ml",
+    "precio": 64500,
+    "precioAnterior": 75000,
+    "descripcion": "Eau de parfum para mujer.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-his-confession",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa His Confession",
+    "precio": 64500,
+    "precioAnterior": 75000,
+    "descripcion": "Eau de parfum para hombre.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-al-qiam-gold",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Al Qiam Gold",
+    "precio": 55000,
+    "precioAnterior": 69000,
+    "descripcion": "Eau de parfum para mujer, intenso.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-sakeena-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Sakeena 100 ml",
+    "precio": 51000,
+    "precioAnterior": 59000,
+    "descripcion": "Eau de parfum.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-sehr-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Sehr 100 ml",
+    "precio": 67000,
+    "precioAnterior": 86000,
+    "descripcion": "Eau de parfum unisex.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "lattafa-haya",
+    "categoria": "perfumes-arabes",
+    "marca": "Lattafa",
+    "nombre": "Lattafa Haya",
+    "precio": 55000,
+    "precioAnterior": 69000,
+    "descripcion": "Eau de parfum para mujer.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "afnan-9am-pour-femme-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Afnan",
+    "nombre": "Afnan 9am Pour Femme 100 ml",
+    "precio": 59000,
+    "precioAnterior": 65000,
+    "descripcion": "Eau de parfum para mujer.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "armaf-club-de-nuit-untold-105-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Armaf",
+    "nombre": "Armaf Club de Nuit Untold 105 ml",
+    "precio": 85000,
+    "precioAnterior": 105000,
+    "descripcion": "Eau de parfum unisex.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "maison-alhambra-athena-100-ml",
+    "categoria": "perfumes-arabes",
+    "marca": "Maison Alhambra",
+    "nombre": "Maison Alhambra Athena 100 ml",
+    "precio": 56000,
+    "precioAnterior": 70000,
+    "descripcion": "",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "maison-alhambra-salvo",
+    "categoria": "perfumes-arabes",
+    "marca": "Maison Alhambra",
+    "nombre": "Maison Alhambra Salvo",
+    "precio": 45000,
+    "precioAnterior": 60000,
+    "descripcion": "Eau de parfum.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "kit-karseell-mascara-y-oleo",
+    "categoria": "karseell",
+    "marca": "Karseell",
+    "nombre": "Kit Karseell máscara y óleo",
+    "precio": 45000,
+    "precioAnterior": 65000,
+    "descripcion": "Máscara capilar con colágeno de 500 ml y aceite Maca Power de 50 ml, para pelo seco y dañado.",
+    "fotos": [
+      "kit-karseell-mascara-y-oleo-1.webp",
+      "kit-karseell-mascara-y-oleo-2.png"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "kit-karseell-shampoo-y-acondicionador",
+    "categoria": "karseell",
+    "marca": "Karseell",
+    "nombre": "Kit Karseell shampoo y acondicionador",
+    "precio": 50000,
+    "precioAnterior": 60000,
+    "descripcion": "Shampoo y acondicionador con colágeno para nutrir y dar brillo.",
+    "fotos": [
+      "kit-karseell-shampoo-y-acondicionador-1.webp",
+      "kit-karseell-shampoo-y-acondicionador-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "mascarilla-karseell-con-colageno-500-ml",
+    "categoria": "karseell",
+    "marca": "Karseell",
+    "nombre": "Mascarilla Karseell con colágeno 500 ml",
+    "precio": 25000,
+    "precioAnterior": 35000,
+    "descripcion": "Hidratación para el pelo. Producto original, envasado al vacío.",
+    "fotos": [
+      "mascarilla-karseell-con-colageno-500-ml-1.webp",
+      "mascarilla-karseell-con-colageno-500-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "mascara-matizadora-karseell-500-ml",
+    "categoria": "karseell",
+    "marca": "Karseell",
+    "nombre": "Máscara matizadora Karseell 500 ml",
+    "precio": 40000,
+    "precioAnterior": 50000,
+    "descripcion": "Máscara violeta que matiza y cuida el pelo.",
+    "fotos": [
+      "mascara-matizadora-karseell-500-ml-1.webp",
+      "mascara-matizadora-karseell-500-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "kit-karseell-shampoo-oleo-y-mascara",
+    "categoria": "karseell",
+    "marca": "Karseell",
+    "nombre": "Kit Karseell shampoo, óleo y máscara",
+    "precio": 75000,
+    "precioAnterior": 90000,
+    "descripcion": "Tres pasos de la línea Maca Power. Sin parabenos.",
+    "fotos": [
+      "kit-karseell-shampoo-oleo-y-mascara-1.webp",
+      "kit-karseell-shampoo-oleo-y-mascara-2.jpg"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "kit-karseell-shampoo-acondicionador-y-serum",
+    "categoria": "karseell",
+    "marca": "Karseell",
+    "nombre": "Kit Karseell shampoo, acondicionador y sérum",
+    "precio": 55000,
+    "precioAnterior": null,
+    "descripcion": "Rutina completa para un pelo más manejable.",
+    "fotos": [
+      "kit-karseell-shampoo-acondicionador-y-serum-1.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "kit-karseell-mascara-violeta-y-serum",
+    "categoria": "karseell",
+    "marca": "Karseell",
+    "nombre": "Kit Karseell máscara violeta y sérum",
+    "precio": 49000,
+    "precioAnterior": null,
+    "descripcion": "Máscara matizadora violeta con sérum.",
+    "fotos": [
+      "kit-karseell-mascara-violeta-y-serum-1.webp",
+      "kit-karseell-mascara-violeta-y-serum-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "kit-de-alisado-karseell-12-semanas",
+    "categoria": "karseell",
+    "marca": "Karseell",
+    "nombre": "Kit de alisado Karseell 12 semanas",
+    "precio": 49000,
+    "precioAnterior": null,
+    "descripcion": "Kit de alisado con keratina para usar en casa.",
+    "fotos": [
+      "kit-de-alisado-karseell-12-semanas-1.webp",
+      "kit-de-alisado-karseell-12-semanas-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "tratamiento-de-keratina-karseell-500-ml",
+    "categoria": "karseell",
+    "marca": "Karseell",
+    "nombre": "Tratamiento de keratina Karseell 500 ml",
+    "precio": 28000,
+    "precioAnterior": null,
+    "descripcion": "Tratamiento alisador con keratina.",
+    "fotos": [
+      "tratamiento-de-keratina-karseell-500-ml-1.webp",
+      "tratamiento-de-keratina-karseell-500-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "oleo-serum-karseell-de-argan",
+    "categoria": "karseell",
+    "marca": "Karseell",
+    "nombre": "Óleo sérum Karseell de argán",
+    "precio": 25000,
+    "precioAnterior": 35000,
+    "descripcion": "Sérum de aceite de argán de la línea Maca Essence.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "xerjoff-erba-pura-100-ml",
+    "categoria": "perfumes-importados",
+    "marca": "Xerjoff",
+    "nombre": "Xerjoff Erba Pura 100 ml",
+    "precio": 410000,
+    "precioAnterior": 470000,
+    "descripcion": "Eau de parfum italiano, unisex.",
+    "fotos": [
+      "xerjoff-erba-pura-100-ml-1.webp",
+      "xerjoff-erba-pura-100-ml-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "carolina-herrera-212-vip-black",
+    "categoria": "perfumes-importados",
+    "marca": "Carolina Herrera",
+    "nombre": "Carolina Herrera 212 VIP Black",
+    "precio": 130000,
+    "precioAnterior": 150000,
+    "descripcion": "Perfume para hombre.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "victoria-s-secret-pure-seduction",
+    "categoria": "perfumes-importados",
+    "marca": "Victoria's Secret",
+    "nombre": "Victoria's Secret Pure Seduction",
+    "precio": 30000,
+    "precioAnterior": 37000,
+    "descripcion": "Body mist.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "victoria-s-secret-bare-vanilla",
+    "categoria": "perfumes-importados",
+    "marca": "Victoria's Secret",
+    "nombre": "Victoria's Secret Bare Vanilla",
+    "precio": 30000,
+    "precioAnterior": 37000,
+    "descripcion": "Fragancia corporal.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "masajeador-cervical-manito",
+    "categoria": "cuidado",
+    "marca": "Manito",
+    "nombre": "Masajeador cervical Manito",
+    "precio": 55000,
+    "precioAnterior": 80000,
+    "descripcion": "Masajeador recargable y portátil para cuello y hombros, con calor y regulador de velocidad.",
+    "fotos": [
+      "masajeador-cervical-manito-1.webp",
+      "masajeador-cervical-manito-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "cepillo-alisador-electrico-3-en-1",
+    "categoria": "cuidado",
+    "marca": "3 en 1",
+    "nombre": "Cepillo alisador eléctrico 3 en 1",
+    "precio": 19000,
+    "precioAnterior": null,
+    "descripcion": "Cepillo alisador. Color negro.",
+    "fotos": [
+      "cepillo-alisador-electrico-3-en-1-1.webp",
+      "cepillo-alisador-electrico-3-en-1-2.jpg"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "mini-waflera-3-en-1",
+    "categoria": "bazar",
+    "marca": "OM",
+    "nombre": "Mini waflera 3 en 1",
+    "precio": 65000,
+    "precioAnterior": null,
+    "descripcion": "Marca OM. Color negro.",
+    "fotos": [
+      "mini-waflera-3-en-1-1.webp",
+      "mini-waflera-3-en-1-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "botella-motivacional-3-en-1",
+    "categoria": "bazar",
+    "marca": "3 en 1",
+    "nombre": "Botella motivacional 3 en 1",
+    "precio": 22000,
+    "precioAnterior": null,
+    "descripcion": "Kit de tres botellas. Colores varios.",
+    "fotos": [
+      "botella-motivacional-3-en-1-1.jpg"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "carrito-de-playa",
+    "categoria": "bazar",
+    "marca": "Playa",
+    "nombre": "Carrito de playa",
+    "precio": 55000,
+    "precioAnterior": null,
+    "descripcion": "Carrito porta reposeras que también es mesa. Color azul.",
+    "fotos": [
+      "carrito-de-playa-1.webp",
+      "carrito-de-playa-2.webp"
+    ],
+    "disponible": true
+  },
+  {
+    "id": "set-de-cuchillos-de-cocina-7-piezas",
+    "categoria": "bazar",
+    "marca": "MTL",
+    "nombre": "Set de cuchillos de cocina 7 piezas",
+    "precio": 19999,
+    "precioAnterior": 25000,
+    "descripcion": "Set MTL de siete piezas.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "set-x12-tuppers-de-vidrio",
+    "categoria": "bazar",
+    "marca": "x12",
+    "nombre": "Set x12 tuppers de vidrio",
+    "precio": 69000,
+    "precioAnterior": 79000,
+    "descripcion": "Doce recipientes herméticos de vidrio reforzado.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "escurridor-de-platos-2-niveles",
+    "categoria": "bazar",
+    "marca": "MTL",
+    "nombre": "Escurridor de platos 2 niveles",
+    "precio": 58000,
+    "precioAnterior": 75000,
+    "descripcion": "Escurridor MTL de acero inoxidable, 65 cm.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "set-de-toallon-toalla-y-toallita",
+    "categoria": "bazar",
+    "marca": "Hogar",
+    "nombre": "Set de toallón, toalla y toallita",
+    "precio": 25000,
+    "precioAnterior": 35000,
+    "descripcion": "Tres piezas de secado rápido.",
+    "fotos": [],
+    "disponible": true
+  },
+  {
+    "id": "plato-doble-plegable-para-mascotas",
+    "categoria": "bazar",
+    "marca": "Mascotas",
+    "nombre": "Plato doble plegable para mascotas",
+    "precio": 7000,
+    "precioAnterior": 15000,
+    "descripcion": "Plato portátil para llevar agua y comida.",
+    "fotos": [],
+    "disponible": true
+  }
+]

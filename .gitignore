@@ -1,0 +1,6 @@
+node_modules
+dist
+*.log
+
+# Notas internas para revisar con papá: no van al repo
+REVISAR.md
