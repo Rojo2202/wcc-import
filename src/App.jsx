@@ -6,6 +6,7 @@ import Catalogo from './components/Catalogo'
 import Ficha from './components/Ficha'
 import Carrito from './components/Carrito'
 import Pie from './components/Pie'
+import BotonWhatsapp from './components/BotonWhatsapp'
 
 const productos = todos.filter((producto) => producto.disponible)
 
@@ -96,6 +97,7 @@ function App() {
         />
       </main>
       <Pie />
+      <BotonWhatsapp />
 
       {productoAbierto && (
         <Ficha
